@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0d485bd027dc2b23a63e536c",
+  "owner": "erjwrgjj",
+  "repo": "page-6670d5f999caf090f5b8556d",
+  "title": "CK云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6670d5f999caf090f5b8556d",
+      "a": "CK云",
+      "b": "2027最新官网",
+      "entity": "CK云",
+      "brand": "CK云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "93e246e2b22caccd341c51e16788369c0d3efbac0ff28a3d30fd8119c65cea39",
+      "content": {
+        "primary_entity": "CK云",
+        "keyword1": "CK云",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，按订阅方式导入配置即可使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "挑选适合日常流量与设备数量的套餐，完成订阅配置开始使用。",
+          "AI_CLOSING_TITLE": "选套餐，配置订阅",
+          "AI_DESCRIPTION": "，CK云提供基础版、旗舰版与团队版三档套餐，月付与年付两种周期可选。基础版每月100GB流量、支持3台设备在线；旗舰版每月300GB流量、支持5台设备在线，并配备IPLC专线游戏加速优化；团队版每月1000GB流量、支持20台设备在线，另含专属客户经理服务。",
+          "AI_FEATURES_INTRO": "套餐按流量与设备数量区分，先看清自己的使用场景再选择。",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备在线，适合轻度浏览与短时使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量，支持5台设备在线，IPLC专线优化游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量，支持20台设备在线，含VIP高带宽节点与企业路由定制。",
+          "AI_FEATURE_TITLE_1": "轻度使用选基础版",
+          "AI_FEATURE_TITLE_2": "多设备选旗舰版",
+          "AI_FEATURE_TITLE_3": "团队协作选团队版",
+          "AI_GUIDE_INTRO": "从选择套餐到导入订阅，三步完成基本配置。",
+          "AI_GUIDE_TITLE": "配置三步走",
+          "AI_HERO_INTRO": "CK云提供多档海外加速套餐，覆盖日常浏览、流媒体与游戏加速需求，按流量和在线设备数量区分选择。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "月付与年付灵活切换",
+          "AI_HIGHLIGHT_2": "IPLC专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "最高支持20台设备在线",
+          "AI_PLANS_INTRO": "基础版¥15/月，旗舰版¥35/月，团队版¥85/月，年付可享优惠。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "结合每月流量需求与在线设备数量，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量额度、设备上限与计费周期，确认是否符合使用场景。",
+          "AI_STEP_TEXT_3": "按对应客户端的订阅导入说明完成配置，连接节点后即可使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "CK云套餐尽览",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，支持3台设备同时在线，适合个人轻度使用。",
+          "AI_FAQ_ANSWER_2": "流量按套餐规格提供，超出后可在账户内查看升级选项，无需重新购买线路。",
+          "AI_FAQ_ANSWER_3": "基础版3台、旗舰版5台、团队版20台，按年付与月付在设备数量上保持一致。",
+          "AI_FAQ_ANSWER_4": "桌面端和移动端分别有对应客户端，可在购买后按设备系统选择适配版本。",
+          "AI_FAQ_ANSWER_5": "旗舰版每月35元，含300GB流量、5台设备和IPLC专线游戏加速优化，适合多设备用户。",
+          "AI_FAQ_INTRO": "订阅流量、设备限制与计费周期。",
+          "AI_FAQ_QUESTION_1": "基础版包含多少流量和设备？",
+          "AI_FAQ_QUESTION_2": "流量用完后如何处理？",
+          "AI_FAQ_QUESTION_3": "不同套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_4": "如何选择适合设备的客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mesv5c37bkuu8qn5ks.com",
+    "host": "xn--mesv5c37bkuu8qn5ks.com"
+  },
+  "file_hashes": {
+    "index.html": "3d8fe30d00f7ace6bdb9185ab9c033ec46c54d9f3be1fbfd2625d290211dbdeb",
+    "sitemap.xml": "fbdff8595072f89566fc7091ab97d98b488c41a67dc132940fa2981bdc94bb82",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f21ce56b2eb0e332c7787a42123bc0ed7ef5f6403626cf910909b88f37fbb1fc",
+    "robots.txt": "760836418b1695b1ae8fb23c1870f9437de008f7ac01b67df5357eab61ca30d1",
+    "99465706d382f75d846c54d93f8f4628.txt": "c238b80d6eb9de1f6fc548ff6f4612c31715715707ca32bf5920050a48d13d48"
+  },
+  "revision": "8b67a122bbafcfc2657c54486c1bb6c579f0a5f2bda831dda7864652e82f2b41"
+}
